@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Latihan Tabel dan Form</title>
+  <style>
+    table, th, td {
+      border: 2px solid black;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 5px 20px;
+    }
+    th {
+      background-color: rgba(0, 0, 255, 0.833);
+      color: white; 
+    }
+    
+    section {
+      margin-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <section>
+    <h2>1. membuat tabel</h2>
+    <table>
+      <thead>
+        <tr>
+          <th rowspan="2">Nama</th>
+          <th colspan="3">Nilai</th>
+        </tr>
+        <tr>
+          <th>Kimia</th>
+          <th>Fisika</th>
+          <th>Biologi</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Robby</td>
+          <td>76</td>
+          <td>80</td>
+          <td>81</td>
+        </tr>
+        <tr>
+          <td>Rendi</td>
+          <td>84</td>
+          <td>70</td>
+          <td>75</td>
+        </tr>
+        <tr>
+          <td>Alfian</td>
+          <td>96</td>
+          <td>70</td>
+          <td>71</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <hr> <section>
+    <h2>2. membuat login</h2>
+    <fieldset>
+      <legend>Login</legend>
+      <p>Username: <input type="text" value="petanikode"></p>
+      <p>Password: <input type="password" value="............"></p>
+      <p><input type="checkbox"> Remember me</p>
+      <p><input type="submit" value="Login"></p>
+    </fieldset>
+  </section>
+
+</body>
+</html>
